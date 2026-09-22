@@ -1,0 +1,23 @@
+{
+    "id": 1,
+    "title1": "Who We",
+    "title2": "Are",
+    "description": "Seba Life is a healthcare support platform dedicated to making essential healthcare services more accessible, affordable, and convenient for individuals and families across Bangladesh.\n\nWe understand that healthcare needs can arise anytime, and getting the right support during emergencies or medical situations is not always easy. Seba Life provides a simple healthcare solution by connecting members with 24/7 doctor consultation, emergency blood assistance, hospital cashback benefits, and healthcare support services through affordable membership plans.\n\nOur goal is to provide reliable healthcare assistance that helps people feel more secure about their health and their family's wellbeing. Through our membership-based healthcare services, we aim to make quality healthcare support available whenever it is needed.\n\nWith Seba Life, healthcare support is not only about treatment, it is about being there for you and your family when it matters most.",
+    "about_image": "design/about/1.jpg",
+    "badge_title": "Your Family's",
+    "badge_subtitle": "Health Partner",
+    "card1_image": "design/icons/about-card-1.svg",
+    "card1_count": "24/7",
+    "card1_text": "Doctor Consultation",
+    "card2_image": "design/icons/about-card-2.svg",
+    "card2_count": "24/7",
+    "card2_text": "Blood Assistance",
+    "card3_image": "design/icons/about-card-3.svg",
+    "card3_count": "Hospital",
+    "card3_text": "Cashback Benefits",
+    "card4_image": "design/icons/about-card-4.svg",
+    "card4_count": "Health Point",
+    "card4_text": "Healthcare Benefits",
+    "created_at": "2026-09-21 06:10:43",
+    "updated_at": "2026-09-21 12:32:06"
+}

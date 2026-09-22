@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "bKash",
+        "logo": "payment-methods/Kylgs0YHgJTWZIt4j1a66wqVXl36iMp9O0QJWKrt.png",
+        "color": "#E2136E",
+        "status": 1,
+        "created_at": "2026-09-22 10:55:37",
+        "updated_at": "2026-09-22 11:38:17"
+    },
+    {
+        "id": 2,
+        "name": "Nagad",
+        "logo": "payment-methods/1IXXXfDcLN6MnLhgr6y74WMCwbf52jYn1XGK2yLj.png",
+        "color": "#F6921E",
+        "status": 1,
+        "created_at": "2026-09-22 10:55:37",
+        "updated_at": "2026-09-22 11:38:45"
+    },
+    {
+        "id": 3,
+        "name": "Rocket",
+        "logo": "payment-methods/0ZgatEo5LCFcaxiGRsqY0M4tolHXVY1PvufZ05WW.png",
+        "color": "#8C3494",
+        "status": 1,
+        "created_at": "2026-09-22 10:55:37",
+        "updated_at": "2026-09-22 11:38:53"
+    },
+    {
+        "id": 4,
+        "name": "Bank Card",
+        "logo": "payment-methods/gu6c2zfApw26AzIJkMHQ4Rvm6dgBUHfjWEzOgGd9.png",
+        "color": "#0B62D6",
+        "status": 1,
+        "created_at": "2026-09-22 10:55:37",
+        "updated_at": "2026-09-22 11:39:03"
+    }
+]

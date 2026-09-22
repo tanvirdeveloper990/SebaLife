@@ -1,0 +1,136 @@
+[
+    {
+        "id": 2,
+        "title": "Our Mission",
+        "description": "Our mission is to make healthcare support simple, reliable, and available to every family through affordable membership services.",
+        "image": "missions/clRLc8sQAsu3s5oWYExwsG9w93Owa1wX76iBsdfA.jpg",
+        "focus_title": "Our mission focuses on",
+        "status": 1,
+        "created_at": "2026-09-21 09:36:10",
+        "updated_at": "2026-09-21 09:36:10",
+        "items": [
+            {
+                "id": 4,
+                "mission_vision_id": 2,
+                "icon": "missions/icons/HiwA0fM7SkKWrSRvUOhfRVG3MmdAfGKJ3posbzlj.png",
+                "color": "#1565c0",
+                "title": "Accessible Healthcare Support",
+                "text": "Easy access to essential healthcare help whenever it is needed.",
+                "sort_order": 0,
+                "created_at": "2026-09-21 09:36:10",
+                "updated_at": "2026-09-21 09:36:10"
+            },
+            {
+                "id": 5,
+                "mission_vision_id": 2,
+                "icon": "missions/icons/MGCBCqipV6D20eJA0v84OPwhgtc4a86EQXxJVawe.png",
+                "color": "#e53935",
+                "title": "24/7 Healthcare Assistance",
+                "text": "Doctor consultation and emergency blood support, day and night.",
+                "sort_order": 1,
+                "created_at": "2026-09-21 09:36:10",
+                "updated_at": "2026-09-21 09:36:10"
+            },
+            {
+                "id": 6,
+                "mission_vision_id": 2,
+                "icon": "missions/icons/f2E3Wl8pzXIZe8N6VS4OeaRPlk9VRDprfMh1Y9E2.png",
+                "color": "#3a9d23",
+                "title": "Affordable Healthcare Solutions",
+                "text": "Membership plans built to fit every family's budget.",
+                "sort_order": 2,
+                "created_at": "2026-09-21 09:36:10",
+                "updated_at": "2026-09-21 09:36:10"
+            },
+            {
+                "id": 7,
+                "mission_vision_id": 2,
+                "icon": "missions/icons/yuduwhrCFCN3SyacVMguuJ5VP7scsW2dLXrRr8qJ.png",
+                "color": "#6f42c1",
+                "title": "Reliable Healthcare Experience",
+                "text": "Dependable service you and your family can trust.",
+                "sort_order": 3,
+                "created_at": "2026-09-21 09:36:10",
+                "updated_at": "2026-09-21 09:36:10"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Our Vision",
+        "description": "We envision a Bangladesh where quality healthcare support is within reach of every person and every family.",
+        "image": "design/about/3.jpg",
+        "focus_title": "Our vision includes",
+        "status": 1,
+        "created_at": "2026-09-21 12:32:06",
+        "updated_at": "2026-09-21 12:32:06",
+        "items": [
+            {
+                "id": 8,
+                "mission_vision_id": 3,
+                "icon": "design/icons/i-users.svg",
+                "color": "#1660B8",
+                "title": "A Healthier Community",
+                "text": "Families who feel secure about their health and their future.",
+                "sort_order": 0,
+                "created_at": "2026-09-21 12:32:06",
+                "updated_at": "2026-09-21 12:32:06"
+            },
+            {
+                "id": 9,
+                "mission_vision_id": 3,
+                "icon": "design/icons/i-unlock.svg",
+                "color": "#E5252A",
+                "title": "Healthcare Without Barriers",
+                "text": "Support that is not limited by distance, cost, or complexity.",
+                "sort_order": 1,
+                "created_at": "2026-09-21 12:32:06",
+                "updated_at": "2026-09-21 12:32:06"
+            },
+            {
+                "id": 10,
+                "mission_vision_id": 3,
+                "icon": "design/icons/i-badge.svg",
+                "color": "#6B3FB0",
+                "title": "Trusted Healthcare Partnership",
+                "text": "Working with doctors and hospitals to earn lasting trust.",
+                "sort_order": 2,
+                "created_at": "2026-09-21 12:32:06",
+                "updated_at": "2026-09-21 12:32:06"
+            },
+            {
+                "id": 11,
+                "mission_vision_id": 3,
+                "icon": "design/icons/i-cpu.svg",
+                "color": "#3A9A2C",
+                "title": "Technology-Driven Care",
+                "text": "Simple digital tools that make healthcare support faster.",
+                "sort_order": 3,
+                "created_at": "2026-09-21 12:32:06",
+                "updated_at": "2026-09-21 12:32:06"
+            },
+            {
+                "id": 12,
+                "mission_vision_id": 3,
+                "icon": "design/icons/i-home.svg",
+                "color": "#F28A1E",
+                "title": "Better Care for Every Family",
+                "text": "Benefits designed around the needs of the whole household.",
+                "sort_order": 4,
+                "created_at": "2026-09-21 12:32:06",
+                "updated_at": "2026-09-21 12:32:06"
+            },
+            {
+                "id": 13,
+                "mission_vision_id": 3,
+                "icon": "design/icons/i-trend.svg",
+                "color": "#12A29A",
+                "title": "Long-Term Healthcare Impact",
+                "text": "Lasting improvements in health outcomes across the country.",
+                "sort_order": 5,
+                "created_at": "2026-09-21 12:32:06",
+                "updated_at": "2026-09-21 12:32:06"
+            }
+        ]
+    }
+]

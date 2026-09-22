@@ -1,0 +1,28 @@
+[
+    {
+        "id": 1,
+        "name": "Silver Package",
+        "tagline": "Affordable Healthcare Support For Everyday Needs",
+        "description": "The Silver Package is designed for individuals and families who want reliable healthcare support at an affordable price.",
+        "theme": "silver",
+        "features": "[\"24\\/7 Doctor Consultation\",\"24\\/7 Blood Assistance\",\"Hospital Cashback Benefit\",\"Health Point Benefits\"]",
+        "prices": "[{\"duration\":\"1 Month\",\"single\":\"275\",\"joint\":\"360\",\"family\":\"475\"},{\"duration\":\"3 Months\",\"single\":\"720\",\"joint\":\"960\",\"family\":\"1600\"},{\"duration\":\"6 Months\",\"single\":\"1250\",\"joint\":\"1880\",\"family\":\"2260\"},{\"duration\":\"12 Months\",\"single\":\"1870\",\"joint\":\"2900\",\"family\":\"4975\"}]",
+        "status": 1,
+        "sort_order": 1,
+        "created_at": "2026-09-21 12:20:43",
+        "updated_at": "2026-09-22 09:31:38"
+    },
+    {
+        "id": 2,
+        "name": "Gold Package",
+        "tagline": "Premium Healthcare Protection For You And Your Family",
+        "description": "The Gold Package provides enhanced healthcare benefits with higher coverage and additional support for members.",
+        "theme": "gold",
+        "features": "[\"Everything in Silver Package\",\"Enhanced Hospital Cashback\",\"Priority Healthcare Support\",\"Extended Family Benefits\"]",
+        "prices": "[{\"duration\":\"1 Month\",\"single\":\"453\",\"joint\":\"748\",\"family\":\"1083\"},{\"duration\":\"3 Months\",\"single\":\"1849\",\"joint\":\"2699\",\"family\":\"3699\"},{\"duration\":\"6 Months\",\"single\":\"2699\",\"joint\":\"3899\",\"family\":\"5299\"},{\"duration\":\"12 Months\",\"single\":\"4799\",\"joint\":\"6399\",\"family\":\"8499\"}]",
+        "status": 1,
+        "sort_order": 2,
+        "created_at": "2026-09-21 12:20:43",
+        "updated_at": "2026-09-22 07:04:27"
+    }
+]

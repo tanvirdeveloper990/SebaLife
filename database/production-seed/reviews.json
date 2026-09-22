@@ -1,0 +1,62 @@
+[
+    {
+        "id": 3,
+        "name": "Tayaba Akter",
+        "image": null,
+        "rating": 5,
+        "text": "The 24/7 doctor consultation is a real relief. I got clear medical advice at midnight without rushing to a clinic.",
+        "created_at": "2026-09-21 12:32:06",
+        "updated_at": "2026-09-21 12:32:06",
+        "status": 1
+    },
+    {
+        "id": 4,
+        "name": "Nusrat Jahan",
+        "image": null,
+        "rating": 5,
+        "text": "When we urgently needed blood for a family member, the team responded quickly and guided us at every step.",
+        "created_at": "2026-09-21 12:32:06",
+        "updated_at": "2026-09-21 12:32:06",
+        "status": 1
+    },
+    {
+        "id": 5,
+        "name": "Jui Akter",
+        "image": null,
+        "rating": 5,
+        "text": "The hospital cashback saved us money on a large bill. The membership has been worth it for our whole family.",
+        "created_at": "2026-09-21 12:32:06",
+        "updated_at": "2026-09-21 12:32:06",
+        "status": 1
+    },
+    {
+        "id": 6,
+        "name": "Farhana Islam",
+        "image": null,
+        "rating": 5,
+        "text": "Friendly, professional support every time I call. It feels good to have a healthcare partner I can rely on.",
+        "created_at": "2026-09-21 12:32:06",
+        "updated_at": "2026-09-21 12:32:06",
+        "status": 1
+    },
+    {
+        "id": 7,
+        "name": "Rahim Uddin",
+        "image": null,
+        "rating": 5,
+        "text": "Getting started was simple and the team explained every benefit clearly. Highly recommended for families.",
+        "created_at": "2026-09-21 12:32:06",
+        "updated_at": "2026-09-21 12:32:06",
+        "status": 1
+    },
+    {
+        "id": 8,
+        "name": "Shirin Sultana",
+        "image": null,
+        "rating": 5,
+        "text": "Priority support made a big difference during a stressful time. I would recommend this membership to anyone.",
+        "created_at": "2026-09-21 12:32:06",
+        "updated_at": "2026-09-21 12:32:06",
+        "status": 1
+    }
+]

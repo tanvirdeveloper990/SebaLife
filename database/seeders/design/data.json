@@ -1,0 +1,224 @@
+{
+ "about": {
+  "image": "about/1.jpg",
+  "cards": [
+   {
+    "icon": "icons/about-card-1.svg",
+    "count": "24/7",
+    "text": "Doctor Consultation"
+   },
+   {
+    "icon": "icons/about-card-2.svg",
+    "count": "24/7",
+    "text": "Blood Assistance"
+   },
+   {
+    "icon": "icons/about-card-3.svg",
+    "count": "Hospital",
+    "text": "Cashback Benefits"
+   },
+   {
+    "icon": "icons/about-card-4.svg",
+    "count": "Health Point",
+    "text": "Healthcare Benefits"
+   }
+  ]
+ },
+ "banner": "banner/1.jpg",
+ "service_titles": [
+  "Home Services",
+  "Caregivers Home Services",
+  "Caregivers Home Servicess",
+  "Caregivers Home Serviceses",
+  "Caregivers Home Servicessas",
+  "Regent Nursing Home Care",
+  "Regent Nursing Home Cares",
+  "Regent Nursing Home Carese"
+ ],
+ "service_images": [
+  "services/1.jpg",
+  "services/2.jpg",
+  "services/3.jpg"
+ ],
+ "service_detail": {
+  "hero_title": "Caregivers Home Services",
+  "hero_text": "Providing compassionate, professional, and certified medical nursing care in the comfort of your home. Customized care plans for elderly, post-surgery, and critical patients.",
+  "button_text": "Request Service Now",
+  "overview_title": "Service Overview",
+  "overview_paras": [
+   "Healthcare concerns can happen anytime. Seba Life provides 24/7 doctor consultation support to help members receive medical advice without unnecessary delays.",
+   "Whether you need guidance about common health issues, symptoms, or general medical concerns, our consultation service helps you connect with healthcare professionals from the comfort of your home."
+  ],
+  "features_title": "Key Features",
+  "features": [
+   {
+    "title": "Online Doctor Consultation",
+    "text": "Connect with qualified doctors through convenient online consultation services.",
+    "color": "#1660B8",
+    "icon": "icons/s-stethoscope.svg"
+   },
+   {
+    "title": "Medical Guidance",
+    "text": "Receive professional advice for your health-related concerns.",
+    "color": "#3A9A2C",
+    "icon": "icons/s-file-check.svg"
+   },
+   {
+    "title": "Health-Related Advice",
+    "text": "Get support regarding symptoms, general wellness, and healthcare decisions.",
+    "color": "#E5252A",
+    "icon": "icons/s-heart-pulse.svg"
+   },
+   {
+    "title": "Phone & Video Support",
+    "text": "Consult doctors through easy communication options based on your convenience.",
+    "color": "#6B3FB0",
+    "icon": "icons/s-video.svg"
+   }
+  ],
+  "why_title": "Why Choose Seba Life Doctor Consultation?",
+  "points": [
+   "Convenient healthcare support from anywhere",
+   "Saves time and reduces unnecessary visits",
+   "Easy access to healthcare guidance",
+   "Available whenever you need support"
+  ],
+  "overview_image": "services/1.jpg",
+  "why_image": "services/2.jpg"
+ },
+ "missions": [
+  {
+   "title": "Our Mission",
+   "description": "Our mission is to make healthcare support simple, reliable, and available to every family through affordable membership services.",
+   "focus_title": "Our mission focuses on",
+   "image": "about/2.jpg",
+   "items": [
+    {
+     "title": "Accessible Healthcare Support",
+     "text": "Easy access to essential healthcare help whenever it is needed.",
+     "color": "#1660B8",
+     "icon": "icons/i-hand-heart.svg"
+    },
+    {
+     "title": "24/7 Healthcare Assistance",
+     "text": "Doctor consultation and emergency blood support, day and night.",
+     "color": "#E5252A",
+     "icon": "icons/i-clock.svg"
+    },
+    {
+     "title": "Affordable Healthcare Solutions",
+     "text": "Membership plans built to fit every family's budget.",
+     "color": "#3A9A2C",
+     "icon": "icons/i-banknote.svg"
+    },
+    {
+     "title": "Reliable Healthcare Experience",
+     "text": "Dependable service you and your family can trust.",
+     "color": "#6B3FB0",
+     "icon": "icons/i-shield.svg"
+    },
+    {
+     "title": "Supportive Healthcare Services",
+     "text": "Caring guidance and benefits that stay with you when it matters.",
+     "color": "#F28A1E",
+     "icon": "icons/i-heart-pulse.svg"
+    },
+    {
+     "title": "Healthcare Accessibility",
+     "text": "Healthcare support that reaches people wherever they live.",
+     "color": "#12A29A",
+     "icon": "icons/i-phone.svg"
+    }
+   ]
+  },
+  {
+   "title": "Our Vision",
+   "description": "We envision a Bangladesh where quality healthcare support is within reach of every person and every family.",
+   "focus_title": "Our vision includes",
+   "image": "about/3.jpg",
+   "items": [
+    {
+     "title": "A Healthier Community",
+     "text": "Families who feel secure about their health and their future.",
+     "color": "#1660B8",
+     "icon": "icons/i-users.svg"
+    },
+    {
+     "title": "Healthcare Without Barriers",
+     "text": "Support that is not limited by distance, cost, or complexity.",
+     "color": "#E5252A",
+     "icon": "icons/i-unlock.svg"
+    },
+    {
+     "title": "Trusted Healthcare Partnership",
+     "text": "Working with doctors and hospitals to earn lasting trust.",
+     "color": "#6B3FB0",
+     "icon": "icons/i-badge.svg"
+    },
+    {
+     "title": "Technology-Driven Care",
+     "text": "Simple digital tools that make healthcare support faster.",
+     "color": "#3A9A2C",
+     "icon": "icons/i-cpu.svg"
+    },
+    {
+     "title": "Better Care for Every Family",
+     "text": "Benefits designed around the needs of the whole household.",
+     "color": "#F28A1E",
+     "icon": "icons/i-home.svg"
+    },
+    {
+     "title": "Long-Term Healthcare Impact",
+     "text": "Lasting improvements in health outcomes across the country.",
+     "color": "#12A29A",
+     "icon": "icons/i-trend.svg"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "What is SEBA Life?",
+   "SEBA Life is a healthcare support platform that gives members access to doctor consultation, blood assistance, hospital cashback and health point benefits through a membership."
+  ],
+  [
+   "How do I become a member?",
+   "Choose a membership plan and contact our team, or use the Login menu and select Become a Member."
+  ],
+  [
+   "Can my family use the membership?",
+   "Family plans are designed to extend benefits to your loved ones. Replace this answer with your exact family coverage rules."
+  ],
+  [
+   "How can I reach SEBA Life?",
+   "Use the Contact Us section below, call us, or message us on WhatsApp using the green button on this page."
+  ]
+ ],
+ "reviews": [
+  [
+   "Tayaba Akter",
+   "The 24/7 doctor consultation is a real relief. I got clear medical advice at midnight without rushing to a clinic."
+  ],
+  [
+   "Nusrat Jahan",
+   "When we urgently needed blood for a family member, the team responded quickly and guided us at every step."
+  ],
+  [
+   "Jui Akter",
+   "The hospital cashback saved us money on a large bill. The membership has been worth it for our whole family."
+  ],
+  [
+   "Farhana Islam",
+   "Friendly, professional support every time I call. It feels good to have a healthcare partner I can rely on."
+  ],
+  [
+   "Rahim Uddin",
+   "Getting started was simple and the team explained every benefit clearly. Highly recommended for families."
+  ],
+  [
+   "Shirin Sultana",
+   "Priority support made a big difference during a stressful time. I would recommend this membership to anyone."
+  ]
+ ],
+ "office_hours_raw": "Saturday – Thursday: 9AM – 6PM|Friday: Closed"
+}
